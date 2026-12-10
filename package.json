@@ -1,0 +1,29 @@
+{
+  "name": "parquecor",
+  "version": "1.0.0",
+  "description": "https://elmaslacra.github.io/Parquecor/",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --port 5175",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elmaslacra/Parquecor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elmaslacra/Parquecor/issues"
+  },
+  "homepage": "https://github.com/elmaslacra/Parquecor#readme",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
